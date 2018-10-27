@@ -11,3 +11,7 @@ Folder: https://sagemakercourse.notebook.us-east-1.sagemaker.aws/tree/SagemakerC
 Downloaded files: 
 D:\AWS\sagemaker
 D:\AWS\sagemaker\XGBoost
+
+Bucket: 
+aan-181026-sagemaker
+arn:aws:s3:::aan-181026-sagemaker
